@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Build something amazing with modern design principles and clean, maintainable code">
+  <title>Modern Landing Page</title>
+  
+  <!-- CSS Files - Order: reset, variables, base, components, responsive -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+  <!-- Navigation Bar -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-container">
+      <div class="navbar-logo">
+        <a href="#" aria-label="Home">✦ Launchpad</a>
+      </div>
+      <ul class="navbar-menu" role="menubar">
+        <li role="none"><a href="#features" role="menuitem">Features</a></li>
+        <li role="none"><a href="#about" role="menuitem">About</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+      </ul>
+      <button class="navbar-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="navbar-toggle-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" role="banner">
+    <div class="hero-container">
+      <span class="hero-badge">✦ Modern &amp; Responsive</span>
+      <h1 class="hero-headline">Build Something Amazing</h1>
+      <p class="hero-description">
+        Create beautiful, responsive websites with modern design principles
+        and clean, maintainable code.
+      </p>
+      <button class="hero-cta" aria-label="Get started with our platform">
+        Get Started
+      </button>
+    </div>
+  </section>
+
+  <!-- Feature Section -->
+  <section class="features" id="features">
+    <div class="features-heading">
+      <h2>Everything You Need</h2>
+      <p>Built with modern tools and best practices to help you ship faster and smarter.</p>
+    </div>
+    <div class="features-container">
+      <article class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <!-- Fast Performance Icon: Lightning bolt -->
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="8" fill="#3b82f6" opacity="0.1"/>
+            <path d="M26 14L18 26H24L22 34L30 22H24L26 14Z" fill="#3b82f6"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Fast Performance</h3>
+        <p class="feature-description">
+          Lightning-fast load times and optimized code for the best user experience.
+        </p>
+      </article>
+      
+      <article class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <!-- Modern Design Icon: Palette/Brush -->
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="8" fill="#8b5cf6" opacity="0.1"/>
+            <path d="M24 14C18.48 14 14 18.48 14 24C14 26.52 14.84 28.84 16.24 30.68C16.84 31.48 17.76 32 18.76 32H20C21.1 32 22 31.1 22 30V29C22 27.9 22.9 27 24 27C25.1 27 26 26.1 26 25V24C26 22.9 26.9 22 28 22H29C30.1 22 31 21.1 31 20C31 16.69 27.31 14 24 14ZM19 24C18.45 24 18 23.55 18 23C18 22.45 18.45 22 19 22C19.55 22 20 22.45 20 23C20 23.55 19.55 24 19 24ZM22 20C21.45 20 21 19.55 21 19C21 18.45 21.45 18 22 18C22.55 18 23 18.45 23 19C23 19.55 22.55 20 22 20ZM26 20C25.45 20 25 19.55 25 19C25 18.45 25.45 18 26 18C26.55 18 27 18.45 27 19C27 19.55 26.55 20 26 20ZM29 24C28.45 24 28 23.55 28 23C28 22.45 28.45 22 29 22C29.55 22 30 22.45 30 23C30 23.55 29.55 24 29 24Z" fill="#8b5cf6"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Modern Design</h3>
+        <p class="feature-description">
+          Beautiful, clean interfaces that users love and that stand the test of time.
+        </p>
+      </article>
+      
+      <article class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <!-- Fully Responsive Icon: Devices (phone, tablet, desktop) -->
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="8" fill="#10b981" opacity="0.1"/>
+            <rect x="14" y="16" width="8" height="14" rx="1" stroke="#10b981" stroke-width="2"/>
+            <rect x="24" y="14" width="10" height="16" rx="1" stroke="#10b981" stroke-width="2"/>
+            <rect x="16" y="32" width="16" height="2" rx="1" fill="#10b981"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Fully Responsive</h3>
+        <p class="feature-description">
+          Perfect display on any device, from mobile phones to large desktop screens.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <p class="footer-text">
+        &copy; 2025 Launchpad. All rights reserved.
+      </p>
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

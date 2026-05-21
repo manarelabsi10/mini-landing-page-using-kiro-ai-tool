@@ -1,0 +1,163 @@
+/* Hero Section Styles */
+
+.hero {
+  /* Full viewport height for impactful first impression */
+  min-height: 100vh;
+  
+  /* Flexbox for vertical and horizontal centering */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Gradient background for visual impact */
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f0fe 50%, #f3f0ff 100%);
+  
+  /* Spacing — account for fixed navbar height (~64px) */
+  padding: calc(var(--spacing-xl) + 64px) var(--spacing-md) var(--spacing-xl);
+}
+
+.hero-container {
+  /* Center content and limit width for readability */
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  
+  /* Spacing between elements */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Badge above headline */
+.hero-badge {
+  display: inline-block;
+  padding: 6px var(--spacing-sm);
+  background-color: rgba(59, 130, 246, 0.1);
+  color: var(--color-primary);
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-semibold);
+  border-radius: 999px;
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hero-headline {
+  /* Large, bold headline for desktop */
+  font-size: var(--font-size-4xl); /* 64px */
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+  
+  /* Spacing */
+  margin: 0;
+  margin-bottom: var(--spacing-sm);
+}
+
+.hero-description {
+  /* Medium font size with good readability */
+  font-size: var(--font-size-xl); /* 24px */
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-secondary);
+  
+  /* Spacing */
+  margin: 0;
+  margin-bottom: var(--spacing-md);
+  
+  /* Limit width for optimal reading */
+  max-width: 600px;
+}
+
+.hero-cta {
+  /* Button styling */
+  padding: var(--spacing-sm) var(--spacing-xl);
+  
+  /* Colors */
+  background-color: var(--color-primary);
+  color: var(--color-background);
+  
+  /* Typography */
+  font-size: var(--font-size-large);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--font-family-base);
+  
+  /* Remove default button styles */
+  border: none;
+  outline: none;
+  
+  /* Rounded corners */
+  border-radius: var(--radius-md);
+  
+  /* Cursor */
+  cursor: pointer;
+  
+  /* Smooth transitions for hover effects */
+  transition: transform var(--transition-base),
+              background-color var(--transition-base),
+              box-shadow var(--transition-base);
+  
+  /* Subtle shadow */
+  box-shadow: var(--shadow-md);
+}
+
+.hero-cta:hover {
+  /* Scale up on hover */
+  transform: scale(1.05);
+  
+  /* Darker background on hover */
+  background-color: var(--color-primary-dark);
+  
+  /* Enhanced shadow on hover */
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-cta:active {
+  /* Slight scale down on click for feedback */
+  transform: scale(0.98);
+}
+
+.hero-cta:focus-visible {
+  /* Visible focus indicator for keyboard navigation */
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Responsive scaling for tablet */
+@media (max-width: 1024px) {
+  .hero-headline {
+    font-size: var(--font-size-3xl); /* 48px */
+  }
+  
+  .hero-description {
+    font-size: var(--font-size-large); /* 18px */
+    max-width: 500px;
+  }
+}
+
+/* Responsive scaling for mobile */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .hero-headline {
+    font-size: var(--font-size-2xl); /* 36px */
+  }
+  
+  .hero-description {
+    font-size: var(--font-size-base); /* 16px */
+    max-width: 100%;
+  }
+  
+  .hero-cta {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: var(--font-size-base);
+    width: 100%;
+    max-width: 300px;
+  }
+}
+

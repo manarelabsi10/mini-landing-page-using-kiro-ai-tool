@@ -1,0 +1,90 @@
+/* Base Styles and Typography */
+
+/* Global Styles */
+html {
+  /* Smooth scrolling behavior */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Font family using CSS custom property */
+  font-family: var(--font-family-base);
+  
+  /* Base font size */
+  font-size: var(--font-size-base);
+  
+  /* Line height for readability */
+  line-height: var(--line-height-normal);
+  
+  /* Text color */
+  color: var(--color-text-secondary);
+  
+  /* Background color */
+  background-color: var(--color-background);
+  
+  /* Remove default margin */
+  margin: 0;
+  padding: 0;
+  
+  /* Improve font rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Styles for Headings */
+
+h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+h3 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+/* Paragraph styles */
+p {
+  margin: 0;
+  line-height: var(--line-height-relaxed);
+}
+
+/* Link styles */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* Button base styles */
+button {
+  font-family: var(--font-family-base);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* Focus styles for accessibility */
+a:focus,
+button:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
